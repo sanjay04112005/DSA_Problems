@@ -9,4 +9,12 @@
 |  |
 | ------- |
 | [1768-merge-strings-alternately](https://github.com/sanjay04112005/DSA_Problems/tree/master/1768-merge-strings-alternately) |
+## Array
+|  |
+| ------- |
+| [2303-calculate-amount-paid-in-taxes](https://github.com/sanjay04112005/DSA_Problems/tree/master/2303-calculate-amount-paid-in-taxes) |
+## Simulation
+|  |
+| ------- |
+| [2303-calculate-amount-paid-in-taxes](https://github.com/sanjay04112005/DSA_Problems/tree/master/2303-calculate-amount-paid-in-taxes) |
 <!---LeetCode Topics End-->
