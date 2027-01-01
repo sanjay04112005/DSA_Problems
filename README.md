@@ -17,4 +17,8 @@
 |  |
 | ------- |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/sanjay04112005/DSA_Problems/tree/master/2303-calculate-amount-paid-in-taxes) |
+## Math
+|  |
+| ------- |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/sanjay04112005/DSA_Problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 <!---LeetCode Topics End-->
